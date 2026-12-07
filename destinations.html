@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Destinations Africaines | TravelGo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="brand-logo">Travel<span>Go</span></a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">&#9776;</button>
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html" data-i18n="nav_home">Accueil</a></li>
+                    <li><a href="destinations.html" class="active" data-i18n="nav_dest">Destinations</a></li>
+                    <li><a href="hotels.html" data-i18n="nav_hotels">Hôtels & Activités</a></li>
+                    <li><a href="booking.html" data-i18n="nav_book">Réservation</a></li>
+                </ul>
+            </nav>
+            <div class="nav-controls">
+                <select id="languageSelector" class="lang-select" aria-label="Langue">
+                    <option value="fr">FR - Français</option>
+                    <option value="en">EN - English</option>
+                    <option value="ar">AR - العربية</option>
+                    <option value="es">ES - Español</option>
+                    <option value="de">DE - Deutsch</option>
+                    <option value="it">IT - Italiano</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-banner">
+        <div class="container">
+            <h1>10 Destinations Africaines d'Exception</h1>
+            <p>Marrakech, Mali, Sénégal, Côte d'Ivoire, Algérie, Île Maurice, Tunisie, Cap-Vert, Zanzibar et Égypte : culture, repères et conseils pratiques.</p>
+        </div>
+    </section>
+
+    <section class="container">
+        <div class="filter-bar">
+            <input type="text" id="destSearch" placeholder="Rechercher un pays ou lieu (ex: Tunisie, Zanzibar, Mali...)">
+            <select id="regionFilter" aria-label="Filtrer par zone géographique">
+                <option value="all">Toutes les zones africaines</option>
+                <option value="nord">Afrique du Nord</option>
+                <option value="ouest">Afrique de l'Ouest</option>
+                <option value="est">Afrique de l'Est</option>
+                <option value="ocean-indien">Océan Indien & Atlantique</option>
+            </select>
+            <select id="budgetFilter" aria-label="Filtrer par budget par nuit">
+                <option value="99999">Tous les budgets / nuit (€)</option>
+                <option value="300">Jusqu'à 300 € / nuit</option>
+                <option value="450">Jusqu'à 450 € / nuit</option>
+                <option value="600">Jusqu'à 600 € / nuit</option>
+            </select>
+            <button type="button" id="resetFilters" class="btn-reset">Réinitialiser</button>
+        </div>
+
+        <div id="noResultsMsg" class="no-results-box"></div>
+
+        <article id="marrakech" class="dest-detail-card" data-name="Marrakech Maroc Afrique du Nord" data-region="nord" data-price="310">
+            <img src="https://images.unsplash.com/photo-1597212618440-806262de4f6b?auto=format&fit=crop&w=900&q=80" alt="Marrakech" class="dest-detail-img">
+            <div class="dest-detail-content">
+                <div>
+                    <span class="card-tag">Afrique du Nord • Maroc</span>
+                    <h2>Marrakech — Palais, Médina & Art de Vivre</h2>
+                    <p style="margin-top: 10px;">Célèbre pour ses façades ocre, ses patios en zellige, ses jardins botaniques et ses souks artisanaux vivants, Marrakech offre un dialogue unique entre histoire impériale et création contemporaine.</p>
+                    <div class="dest-meta-grid">
+                        <div><strong>Meilleure période :</strong> Mars à Mai & Septembre à Novembre</div>
+                        <div><strong>Monnaie & Tarifs :</strong> Dirham marocain (MAD) • Tarifs indicatifs en €</div>
+                        <div><strong>Lieux / Repères :</strong> Palais de la Bahia, Médersa Ben Youssef, Jardin Majorelle</div>
+                        <div><strong>Conseil pratique :</strong> Visitez les souks dès l'ouverture matinale avant 10h30 et privilégiez les artisans identifiés.</div>
+                    </div>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;">
+                    <span class="price-tag">Séjour indicatif dès 310 € / nuit</span>
+                    <a href="booking.html" class="btn btn-gold">Simuler ce séjour</a>
+                </div>
+            </div>
+        </article>
+
+        <article id="mali" class="dest-detail-card" data-name="Mali Bamako Djenné Pays Dogon Afrique de l'Ouest" data-region="ouest" data-price="240">
+            <img src="https://images.unsplash.com/photo-1523805009345-7448845a9e53?auto=format&fit=crop&w=900&q=80" alt="Mali" class="dest-detail-img" loading="lazy">
+            <div class="dest-detail-content">
+                <div>
+                    <span class="card-tag">Afrique de l'Ouest • Mali</span>
+                    <h2>Mali — Terre de Banco, Musique & Mémoire</h2>
+                    <p style="margin-top: 10px;">Berceau de grands empires médiévaux, le Mali séduit par son architecture en banco, la richesse de ses griots, ses textiles bogolan et la profondeur de ses traditions musicales et artistiques.</p>
+                    <div class="dest-meta-grid">
+                        <div><strong>Meilleure période :</strong> Novembre à Février (saison sèche et fraîche)</div>
+                        <div><strong>Monnaie & Tarifs :</strong> Franc CFA (XOF) • Tarifs indicatifs en €</div>
+                        <div><strong>Lieux / Repères :</strong> Grande Mosquée de Djenné, Falaises de Bandiagara, Patrimoine de Bamako</div>
+                        <div><strong>Conseil pratique :</strong> Prévoyez des vêtements légers en coton, de l'eau en quantité et un guide local déclaré.</div>
+                    </div>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;">
+                    <span class="price-tag">Séjour indicatif dès 240 € / nuit</span>
+                    <a href="booking.html" class="btn btn-gold">Simuler ce séjour</a>
+                </div>
+            </div>
+        </article>
+
+        <article id="senegal" class="dest-detail-card" data-name="Sénégal Dakar Gorée Saint-Louis Afrique de l'Ouest" data-region="ouest" data-price="280">
+            <img src="https://images.unsplash.com/photo-1580746738099-7827b7615e57?auto=format&fit=crop&w=900&q=80" alt="Sénégal" class="dest-detail-img" loading="lazy">
+            <div class="dest-detail-content">
+                <div>
+                    <span class="card-tag">Afrique de l'Ouest • Sénégal</span>
+                    <h2>Sénégal — Teranga, Île de Gorée & Saint-Louis</h2>
+                    <p style="margin-top: 10px;">Réputé pour l'hospitalité de la Teranga, le Sénégal marie l'énergie créative de Dakar, l'histoire mémorielle de l'île de Gorée, le charme colonial de Saint-Louis et les lagunes du Sine-Saloum.</p>
+                    <div class="dest-meta-grid">
+                        <div><strong>Meilleure période :</strong> Novembre à Mai (saison sèche)</div>
+                        <div><strong>Monnaie & Tarifs :</strong> Franc CFA (XOF) • Tarifs indicatifs en €</div>
+                        <div><strong>Lieux / Repères :</strong> Île de Gorée, Saint-Louis, Lac Rose & Delta du Saloum</div>
+                        <div><strong>Conseil pratique :</strong> Embarquez tôt le matin pour l'île de Gorée afin de profiter de la lumière et du calme.</div>
+                    </div>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;">
+                    <span class="price-tag">Séjour indicatif dès 280 € / nuit</span>
+                    <a href="booking.html" class="btn btn-gold">Simuler ce séjour</a>
+                </div>
+            </div>
+        </article>
+
+        <article id="cote-divoire" class="dest-detail-card" data-name="Côte d'Ivoire Abidjan Grand-Bassam Afrique de l'Ouest" data-region="ouest" data-price="330">
+            <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=900&q=80" alt="Côte d'Ivoire" class="dest-detail-img" loading="lazy">
+            <div class="dest-detail-content">
+                <div>
+                    <span class="card-tag">Afrique de l'Ouest • Côte d'Ivoire</span>
+                    <h2>Côte d'Ivoire — Abidjan, Grand-Bassam & Arts Premiers</h2>
+                    <p style="margin-top: 10px;">Entre la modernité dynamique d'Abidjan, les façades historiques de Grand-Bassam classées UNESCO et les traditions des masques et bronzes, la Côte d'Ivoire offre un voyage contrasté et chaleureux.</p>
+                    <div class="dest-meta-grid">
+                        <div><strong>Meilleure période :</strong> Décembre à Mars (saison sèche principale)</div>
+                        <div><strong>Monnaie & Tarifs :</strong> Franc CFA (XOF) • Tarifs indicatifs en €</div>
+                        <div><strong>Lieux / Repères :</strong> Quartier historique de Grand-Bassam, Plateau d'Abidjan, Forêt du Banco</div>
+                        <div><strong>Conseil pratique :</strong> Réservez vos déplacements lagunaires et visites culturelles à l'avance pendant la haute saison.</div>
+                    </div>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;">
+                    <span class="price-tag">Séjour indicatif dès 330 € / nuit</span>
+                    <a href="booking.html" class="btn btn-gold">Simuler ce séjour</a>
+                </div>
+            </div>
+        </article>
+
+        <article id="algerie" class="dest-detail-card" data-name="Algérie Alger Constantine Sahara Tassili Afrique du Nord" data-region="nord" data-price="290">
+            <img src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=900&q=80" alt="Algérie" class="dest-detail-img" loading="lazy">
+            <div class="dest-detail-content">
+                <div>
+                    <span class="card-tag">Afrique du Nord • Algérie</span>
+                    <h2>Algérie — Casbah d'Alger, Cités Antiques & Sahara</h2>
+                    <p style="margin-top: 10px;">Plus vaste pays d'Afrique, l'Algérie réunit la Casbah d'Alger surplombant la Méditerranée, les vestiges romains de Timgad et Djemila, les ponts de Constantine et les paysages grandioses du Tassili.</p>
+                    <div class="dest-meta-grid">
+                        <div><strong>Meilleure période :</strong> Mars à Mai & Octobre à Novembre (Nord) / Nov. à Fév. (Sud)</div>
+                        <div><strong>Monnaie & Tarifs :</strong> Dinar algérien (DZD) • Tarifs indicatifs en €</div>
+                        <div><strong>Lieux / Repères :</strong> Casbah d'Alger, Vallée du M'Zab, Hoggar & Tassili n'Ajjer</div>
+                        <div><strong>Conseil pratique :</strong> Adaptez la période selon la région (littoral au printemps/automne, désert en hiver).</div>
+                    </div>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;">
+                    <span class="price-tag">Séjour indicatif dès 290 € / nuit</span>
+                    <a href="booking.html" class="btn btn-gold">Simuler ce séjour</a>
+                </div>
+            </div>
+        </article>
+
+        <article id="ile-maurice" class="dest-detail-card" data-name="Île Maurice Grand Baie Le Morne Océan Indien" data-region="ocean-indien" data-price="560">
+            <img src="https://images.unsplash.com/photo-1589553416260-f586c8f1514f?auto=format&fit=crop&w=900&q=80" alt="Île Maurice" class="dest-detail-img" loading="lazy">
+            <div class="dest-detail-content">
+                <div>
+                    <span class="card-tag">Océan Indien • Île Maurice</span>
+                    <h2>Île Maurice — Lagons Turquoise, Morne & Métissage</h2>
+                    <p style="margin-top: 10px;">Île volcanique de l'océan Indien, Maurice séduit par ses lagons protégés par la barrière de corail, le Morne Brabant classé UNESCO, ses jardins botaniques et sa gastronomie métissée.</p>
+                    <div class="dest-meta-grid">
+                        <div><strong>Meilleure période :</strong> Mai à Décembre (climat sec et ensoleillé)</div>
+                        <div><strong>Monnaie & Tarifs :</strong> Roupie mauricienne (MUR) • Tarifs indicatifs en €</div>
+                        <div><strong>Lieux / Repères :</strong> Morne Brabant, Jardin de Pamplemousses, Terres des 7 Couleurs</div>
+                        <div><strong>Conseil pratique :</strong> Privilégiez la côte ouest ou nord pour des eaux calmes et des couchers de soleil dégagés.</div>
+                    </div>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;">
+                    <span class="price-tag">Séjour indicatif dès 560 € / nuit</span>
+                    <a href="booking.html" class="btn btn-gold">Simuler ce séjour</a>
+                </div>
+            </div>
+        </article>
+
+        <article id="tunisie" class="dest-detail-card" data-name="Tunisie Tunis Carthage Sidi Bou Saïd Djerba Afrique du Nord" data-region="nord" data-price="260">
+            <img src="https://images.unsplash.com/photo-1559592413-7cec4d0cae2b?auto=format&fit=crop&w=900&q=80" alt="Tunisie" class="dest-detail-img" loading="lazy">
+            <div class="dest-detail-content">
+                <div>
+                    <span class="card-tag">Afrique du Nord • Tunisie</span>
+                    <h2>Tunisie — Carthage, Médinas & Horizons Sahariens</h2>
+                    <p style="margin-top: 10px;">À la croisée de la Méditerranée et du Sahara, la Tunisie dévoile les ruines antiques de Carthage, les ruelles bleues et blanches de Sidi Bou Saïd, les médinas de Tunis et Kairouan, ainsi que les oasis du Sud.</p>
+                    <div class="dest-meta-grid">
+                        <div><strong>Meilleure période :</strong> Avril à Juin & Septembre à Novembre</div>
+                        <div><strong>Monnaie & Tarifs :</strong> Dinar tunisien (TND) • Tarifs indicatifs en €</div>
+                        <div><strong>Lieux / Repères :</strong> Site de Carthage, Médina de Tunis, Sidi Bou Saïd & Tozeur</div>
+                        <div><strong>Conseil pratique :</strong> Explorez les médinas tôt le matin et goûtez aux spécialités locales dans les marchés couverts.</div>
+                    </div>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;">
+                    <span class="price-tag">Séjour indicatif dès 260 € / nuit</span>
+                    <a href="booking.html" class="btn btn-gold">Simuler ce séjour</a>
+                </div>
+            </div>
+        </article>
+
+        <article id="cap-vert" class="dest-detail-card" data-name="Cap Vert Mindelo Santo Antão Sal Atlantique Afrique de l'Ouest" data-region="ocean-indien" data-price="340">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80" alt="Cap-Vert" class="dest-detail-img" loading="lazy">
+            <div class="dest-detail-content">
+                <div>
+                    <span class="card-tag">Atlantique / Afrique de l'Ouest • Cap-Vert</span>
+                    <h2>Cap-Vert — Vallées Volcaniques, Morna & Brise Atlantique</h2>
+                    <p style="margin-top: 10px;">Archipel volcanique au large de l'Afrique de l'Ouest, le Cap-Vert allie randonnées spectaculaires à Santo Antão, ambiance musicale à Mindelo et plages ouvertes sur l'Atlantique.</p>
+                    <div class="dest-meta-grid">
+                        <div><strong>Meilleure période :</strong> Novembre à Juin (saison sèche et alizés agréables)</div>
+                        <div><strong>Monnaie & Tarifs :</strong> Escudo cap-verdien (CVE) • Tarifs indicatifs en €</div>
+                        <div><strong>Lieux / Repères :</strong> Vallée de Paul à Santo Antão, Mindelo, Volcan de Fogo</div>
+                        <div><strong>Conseil pratique :</strong> Prévoyez des chaussures de marche adaptées aux sentiers de montagne et une veste coupe-vent.</div>
+                    </div>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;">
+                    <span class="price-tag">Séjour indicatif dès 340 € / nuit</span>
+                    <a href="booking.html" class="btn btn-gold">Simuler ce séjour</a>
+                </div>
+            </div>
+        </article>
+
+        <article id="zanzibar" class="dest-detail-card" data-name="Zanzibar Stone Town Nungwi Tanzanie Afrique de l'Est" data-region="est" data-price="470">
+            <img src="https://images.unsplash.com/photo-1586861635167-e5223aadc9fe?auto=format&fit=crop&w=900&q=80" alt="Zanzibar" class="dest-detail-img" loading="lazy">
+            <div class="dest-detail-content">
+                <div>
+                    <span class="card-tag">Afrique de l'Est • Zanzibar</span>
+                    <h2>Zanzibar — Stone Town, Route des Épices & Eaux Émeraude</h2>
+                    <p style="margin-top: 10px;">Archipel d'Afrique de l'Est marqué par l'histoire swahilie, les portes sculptées de Stone Town, les plantations d'épices et les plages bordées de boutres traditionnels.</p>
+                    <div class="dest-meta-grid">
+                        <div><strong>Meilleure période :</strong> Juin à Octobre & Décembre à Février</div>
+                        <div><strong>Monnaie & Tarifs :</strong> Shilling tanzanien (TZS) • Tarifs indicatifs en €</div>
+                        <div><strong>Lieux / Repères :</strong> Stone Town (UNESCO), plantations d'épices, réserve de Jozani</div>
+                        <div><strong>Conseil pratique :</strong> Respectez les codes vestimentaires dans les ruelles de Stone Town et les villages locaux.</div>
+                    </div>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;">
+                    <span class="price-tag">Séjour indicatif dès 470 € / nuit</span>
+                    <a href="booking.html" class="btn btn-gold">Simuler ce séjour</a>
+                </div>
+            </div>
+        </article>
+
+        <article id="egypte" class="dest-detail-card" data-name="Égypte Le Caire Louxor Nil Assouan Afrique du Nord" data-region="nord" data-price="410">
+            <img src="https://images.unsplash.com/photo-1539768942893-daf53e448371?auto=format&fit=crop&w=900&q=80" alt="Égypte" class="dest-detail-img" loading="lazy">
+            <div class="dest-detail-content">
+                <div>
+                    <span class="card-tag">Afrique du Nord • Égypte</span>
+                    <h2>Égypte — Civilisation Pharaonique, Nil & Vallées Millénaires</h2>
+                    <p style="margin-top: 10px;">Terre d'une civilisation millénaire, l'Égypte rassemble les temples monumentaux de Louxor et Karnak, le plateau de Gizeh, les croisières paisibles sur le Nil et un patrimoine archéologique incomparable.</p>
+                    <div class="dest-meta-grid">
+                        <div><strong>Meilleure période :</strong> Octobre à Avril (températures douces pour les visites)</div>
+                        <div><strong>Monnaie & Tarifs :</strong> Livre égyptienne (EGP) • Tarifs indicatifs en €</div>
+                        <div><strong>Lieux / Repères :</strong> Gizeh & Grand Musée, Temples de Louxor et Karnak, Vallée des Rois</div>
+                        <div><strong>Conseil pratique :</strong> Démarrez les visites archéologiques dès l'aube pour éviter la chaleur et les heures d'affluence.</div>
+                    </div>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;">
+                    <span class="price-tag">Séjour indicatif dès 410 € / nuit</span>
+                    <a href="booking.html" class="btn btn-gold">Simuler ce séjour</a>
+                </div>
+            </div>
+        </article>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html" class="brand-logo">Travel<span>Go</span></a>
+                    <p style="margin-top: 15px;" data-i18n="footer_about">Plateforme internationale dédiée au voyage culturel et raffiné en Afrique. Patrimoine, savoir-faire, conseils pratiques et itinéraires sur mesure.</p>
+                </div>
+                <div>
+                    <h4 style="color: var(--gold); margin-bottom: 15px;">Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="destinations.html">Destinations (10)</a></li>
+                        <li><a href="hotels.html">Hôtels & Activités</a></li>
+                        <li><a href="booking.html">Simulation de budget (€)</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="color: var(--gold); margin-bottom: 15px;">Mention Pédagogique</h4>
+                    <p style="font-size: 0.85rem;">Projet universitaire de développement web (HTML5, CSS3, Flexbox, CSS Grid, Responsive, JavaScript). Toutes les offres, hôtels, tarifs et avis sont fictifs.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 TravelGo — Le voyage commence ici. L’expérience fait la différence.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

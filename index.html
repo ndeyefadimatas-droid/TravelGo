@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelGo Afrique | Le voyage commence ici. L’expérience fait la différence.</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="brand-logo">Travel<span>Go</span></a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">&#9776;</button>
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html" class="active" data-i18n="nav_home">Accueil</a></li>
+                    <li><a href="destinations.html" data-i18n="nav_dest">Destinations</a></li>
+                    <li><a href="hotels.html" data-i18n="nav_hotels">Hôtels & Activités</a></li>
+                    <li><a href="booking.html" data-i18n="nav_book">Réservation</a></li>
+                </ul>
+            </nav>
+            <div class="nav-controls">
+                <select id="languageSelector" class="lang-select" aria-label="Langue">
+                    <option value="fr">FR - Français</option>
+                    <option value="en">EN - English</option>
+                    <option value="ar">AR - العربية</option>
+                    <option value="es">ES - Español</option>
+                    <option value="de">DE - Deutsch</option>
+                    <option value="it">IT - Italiano</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <span class="hero-badge" data-i18n="hero_badge">Collection Afrique d'Exception</span>
+            <h1 data-i18n="hero_title">Le voyage commence ici. L’expérience fait la différence.</h1>
+            <p data-i18n="hero_desc">Explorez dix destinations africaines emblématiques avec des guides culturels authentiques, des conseils pratiques, des adresses confidentielles et une simulation de budget en euros.</p>
+            <div class="hero-buttons">
+                <a href="destinations.html" class="btn btn-gold" data-i18n="btn_explore">Explorer les 10 destinations</a>
+                <a href="booking.html" class="btn btn-outline" data-i18n="btn_simulate">Simuler mon séjour</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="demo-notice" data-i18n="disclaimer_global">
+                Projet pédagogique TravelGo : Les hôtels, tarifs indicatifs en euros (€) et avis affichés sont des exemples fictifs de démonstration. Aucun paiement réel n'est effectué.
+            </div>
+
+            <div class="section-header">
+                <span class="section-subtitle">Notre Philosophie</span>
+                <h2 class="section-title">Pourquoi choisir TravelGo Afrique ?</h2>
+                <p>Une approche culturelle, transparente et sur mesure pour préparer votre itinéraire à travers le continent africain.</p>
+            </div>
+
+            <div class="grid-3">
+                <div class="card">
+                    <div class="card-body">
+                        <span class="card-tag">01 • Patrimoine & Culture</span>
+                        <h3 class="card-title">Guides Culturels Authentiques</h3>
+                        <p class="card-text">Chaque destination s'accompagne de repères historiques, des meilleures saisons de visite et de conseils pratiques respectueux des cultures locales.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-body">
+                        <span class="card-tag">02 • Sélection Raffinée</span>
+                        <h3 class="card-title">Adresses & Immersions</h3>
+                        <p class="card-text">Des riads, lodges et résidences inspirés des savoir-faire locaux, associés à des activités artisanales, gastronomiques et naturelles.</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-body">
+                        <span class="card-tag">03 • Clarté Budgétaire</span>
+                        <h3 class="card-title">Simulation Interactive en €</h3>
+                        <p class="card-text">Estimez instantanément le budget indicatif de votre séjour selon la destination choisie, le nombre de voyageurs et la durée.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 35px;">
+                <a href="destinations.html" class="btn btn-gold">Découvrir nos 10 destinations</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Aperçu du Catalogue</span>
+                <h2 class="section-title">Séjours & Expériences Signature</h2>
+                <p>Un avant-goût de notre sélection d'hébergements et d'activités culturelles à travers l'Afrique.</p>
+            </div>
+            <div class="grid-3">
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1597212618440-806262de4f6b?auto=format&fit=crop&w=900&q=80" alt="Marrakech" class="card-img" loading="lazy">
+                    <div class="card-body">
+                        <span class="card-tag">Exemple Hôtelier • Marrakech</span>
+                        <h3 class="card-title">Riad Dar Al-Qasr</h3>
+                        <p class="card-text">Architecture marocaine restaurée, patio arboré, hammam traditionnel et cuisine du terroir.</p>
+                        <p class="price-tag">310 € / nuit (Tarif indicatif)</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.trvl-media.com/place/3000387092/29c15a5e-d30c-4d8a-aec4-65fc3f9bfc47.jpg" alt="Sénégal" class="card-img" loading="lazy">
+                    <div class="card-body">
+                        <span class="card-tag">Expérience Culturelle • Sénégal</span>
+                        <h3 class="card-title">Balade Pirogue & Histoire de Gorée</h3>
+                        <p class="card-text">Découverte guidée du patrimoine de Gorée suivie d'une immersion culinaire et musicale.</p>
+                        <p class="price-tag">85 € / personne (Tarif indicatif)</p>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1589553416260-f586c8f1514f?auto=format&fit=crop&w=900&q=80" alt="Île Maurice" class="card-img" loading="lazy">
+                    <div class="card-body">
+                        <span class="card-tag">Exemple Hôtelier • Île Maurice</span>
+                        <h3 class="card-title">Lagoon Sanctuary Resort Maurice</h3>
+                        <p class="card-text">Séjour balnéaire face au lagon, excursions botaniques et découverte des paysages du Morne.</p>
+                        <p class="price-tag">560 € / nuit (Tarif indicatif)</p>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 35px;">
+                <a href="hotels.html" class="btn btn-outline">Explorer Hôtels & Activités</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-dark">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle" data-i18n="sec_test_sub">Récits de Voyageurs</span>
+                <h2 class="section-title" data-i18n="sec_test_title">Témoignages Clients (Exemples Fictifs)</h2>
+                <p style="color: #CFC7BA;">Avis simulés illustrant l'utilité des guides culturels et du simulateur de séjour TravelGo.</p>
+            </div>
+            <div class="grid-3">
+                <div class="testimonial-card">
+                    <p class="testimonial-quote">« Les conseils sur la saisonnalité et les visites matinales en Tunisie et à Marrakech nous ont permis d'éviter l'affluence. »</p>
+                    <p class="testimonial-author">Salma & Youssef K. — Circuit Afrique du Nord (Avis fictif)</p>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-quote">« Découvrir la culture et l'artisanat du Sénégal et de la Côte d'Ivoire avec des repères clairs a rendu notre projet très concret. »</p>
+                    <p class="testimonial-author">Marc-Antoine D. — Découverte Afrique de l'Ouest (Avis fictif)</p>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-quote">« Comparer Zanzibar, le Cap-Vert et l'Île Maurice puis estimer notre budget en euros en quelques clics a été très pratique. »</p>
+                    <p class="testimonial-author">Nadia L. — Escapades Îles & Littoral (Avis fictif)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html" class="brand-logo">Travel<span>Go</span></a>
+                    <p style="margin-top: 15px;" data-i18n="footer_about">Plateforme internationale dédiée au voyage culturel et raffiné en Afrique. Patrimoine, savoir-faire, conseils pratiques et itinéraires sur mesure.</p>
+                </div>
+                <div>
+                    <h4 style="color: var(--gold); margin-bottom: 15px;">Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="destinations.html">Destinations (10)</a></li>
+                        <li><a href="hotels.html">Hôtels & Activités</a></li>
+                        <li><a href="booking.html">Simulation de budget (€)</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="color: var(--gold); margin-bottom: 15px;">Mention Pédagogique</h4>
+                    <p style="font-size: 0.85rem;">Projet universitaire de développement web (HTML5, CSS3, Flexbox, CSS Grid, Responsive, JavaScript). Toutes les offres, hôtels, tarifs et avis sont fictifs.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 TravelGo — Le voyage commence ici. L’expérience fait la différence.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

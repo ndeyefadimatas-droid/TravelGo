@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulateur de Séjour Afrique (€) | TravelGo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="brand-logo">Travel<span>Go</span></a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">&#9776;</button>
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html" data-i18n="nav_home">Accueil</a></li>
+                    <li><a href="destinations.html" data-i18n="nav_dest">Destinations</a></li>
+                    <li><a href="hotels.html" data-i18n="nav_hotels">Hôtels & Activités</a></li>
+                    <li><a href="booking.html" class="active" data-i18n="nav_book">Réservation</a></li>
+                </ul>
+            </nav>
+            <div class="nav-controls">
+                <select id="languageSelector" class="lang-select" aria-label="Langue">
+                    <option value="fr">FR - Français</option>
+                    <option value="en">EN - English</option>
+                    <option value="ar">AR - العربية</option>
+                    <option value="es">ES - Español</option>
+                    <option value="de">DE - Deutsch</option>
+                    <option value="it">IT - Italiano</option>
+                </select>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-banner">
+        <div class="container">
+            <h1>Simulateur de Séjour en Afrique</h1>
+            <p>Calculez automatiquement une estimation indicative en euros (€) selon votre destination, la durée et vos activités.</p>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="demo-notice">
+                <strong>Avertissement Pédagogique :</strong> Ce formulaire est une simulation interactive en JavaScript. Aucune réservation réelle, aucune collecte de données sensibles ni aucun paiement en euros n'est effectué.
+            </div>
+
+            <div class="booking-layout">
+                <div class="form-box">
+                    <h2 style="margin-bottom: 25px;">Paramètres de votre simulation</h2>
+                    <form id="bookingForm">
+                        <div class="form-group">
+                            <label for="clientName">Nom et Prénom du voyageur</label>
+                            <input type="text" id="clientName" placeholder="Ex: Yasmine Mansouri" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="clientEmail">Adresse e-mail de contact</label>
+                            <input type="email" id="clientEmail" placeholder="yasmine.mansouri@exemple.fr" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="bookDest">Destination africaine & Hôtel fictif</label>
+                            <select id="bookDest">
+                                <option value="marrakech" data-rate="310">Marrakech — Riad Dar Al-Qasr (Exemple) (310 € / nuit)</option>
+                                <option value="mali" data-rate="240">Mali — Résidence du Fleuve Niger (Exemple) (240 € / nuit)</option>
+                                <option value="senegal" data-rate="280">Sénégal — Lodge de la Teranga & Lagon (Exemple) (280 € / nuit)</option>
+                                <option value="cote-divoire" data-rate="330">Côte d'Ivoire — Domaine Lagunaire d'Abidjan (Exemple) (330 € / nuit)</option>
+                                <option value="algerie" data-rate="290">Algérie — Palais Méditerranéen d'Alger (Exemple) (290 € / nuit)</option>
+                                <option value="ile-maurice" data-rate="560">Île Maurice — Lagoon Sanctuary Resort Maurice (Exemple) (560 € / nuit)</option>
+                                <option value="tunisie" data-rate="260">Tunisie — Dar El-Marsa & Médina Suites (Exemple) (260 € / nuit)</option>
+                                <option value="cap-vert" data-rate="340">Cap-Vert — Casa Miradouro Atlantique (Exemple) (340 € / nuit)</option>
+                                <option value="zanzibar" data-rate="470">Zanzibar — Stone Town & Coral Reef Villas (Exemple) (470 € / nuit)</option>
+                                <option value="egypte" data-rate="410">Égypte — Nile Heritage Suites Louxor (Exemple) (410 € / nuit)</option>
+                            </select>
+                        </div>
+
+                        <div class="grid-2" style="gap: 20px;">
+                            <div class="form-group">
+                                <label for="bookNights">Nombre de nuits</label>
+                                <input type="number" id="bookNights" min="1" max="30" value="4" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="bookGuests">Nombre de voyageurs</label>
+                                <input type="number" id="bookGuests" min="1" max="10" value="2" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Activités culturelles optionnelles (tarif indicatif par personne)</label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-item">
+                                    <input type="checkbox" class="activity-check" value="90">
+                                    <span>Atelier Zellige & Calligraphie (90 € / pers.) — Marrakech</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" class="activity-check" value="75">
+                                    <span>Initiation Bogolan & Percussions (75 € / pers.) — Mali</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" class="activity-check" value="85">
+                                    <span>Balade Pirogue & Histoire de Gorée (85 € / pers.) — Sénégal</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" class="activity-check" value="95">
+                                    <span>Circuit UNESCO Grand-Bassam & Artisans (95 € / pers.) — Côte d'Ivoire</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" class="activity-check" value="80">
+                                    <span>Parcours Architectural Casbah & Musée (80 € / pers.) — Algérie</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" class="activity-check" value="135">
+                                    <span>Excursion Lagon & Jardin Botanique (135 € / pers.) — Île Maurice</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" class="activity-check" value="75">
+                                    <span>Circuit Carthage, Sidi Bou Saïd & Céramique (75 € / pers.) — Tunisie</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" class="activity-check" value="90">
+                                    <span>Randonnée Vallée de Paul & Soirée Morna (90 € / pers.) — Cap-Vert</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" class="activity-check" value="115">
+                                    <span>Route des Épices & Balade en Boutre (115 € / pers.) — Zanzibar</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" class="activity-check" value="130">
+                                    <span>Visite Privée Karnak, Vallée des Rois & Felouque (130 € / pers.) — Égypte</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-gold" style="width: 100%; margin-top: 10px;">Générer la simulation de réservation</button>
+                    </form>
+
+                    <div id="confirmationBox" class="confirmation-modal"></div>
+                </div>
+
+                <aside class="summary-box">
+                    <h3 style="margin-bottom: 20px; border-bottom: 2px solid var(--gold); padding-bottom: 10px;">Estimation en Temps Réel (€)</h3>
+                    <div class="summary-row">
+                        <span>Destination :</span>
+                        <strong id="sumDest">Marrakech</strong>
+                    </div>
+                    <div class="summary-row">
+                        <span>Hébergement (1 chambre / 2 pers.) :</span>
+                        <span id="sumHotel">1 240 €</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Activités sélectionnées :</span>
+                        <span id="sumActivities">0 €</span>
+                    </div>
+                    <div class="summary-total">
+                        <span>Total Indicatif :</span>
+                        <span id="sumTotal">1 240 €</span>
+                    </div>
+                    <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 20px;">
+                        * Calcul automatique en euros (€) basé sur une chambre pour 2 voyageurs et les activités cochées. Exemple pédagogique uniquement.
+                    </p>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html" class="brand-logo">Travel<span>Go</span></a>
+                    <p style="margin-top: 15px;" data-i18n="footer_about">Plateforme internationale dédiée au voyage culturel et raffiné en Afrique. Patrimoine, savoir-faire, conseils pratiques et itinéraires sur mesure.</p>
+                </div>
+                <div>
+                    <h4 style="color: var(--gold); margin-bottom: 15px;">Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="destinations.html">Destinations (10)</a></li>
+                        <li><a href="hotels.html">Hôtels & Activités</a></li>
+                        <li><a href="booking.html">Simulation de budget (€)</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 style="color: var(--gold); margin-bottom: 15px;">Mention Pédagogique</h4>
+                    <p style="font-size: 0.85rem;">Projet universitaire de développement web (HTML5, CSS3, Flexbox, CSS Grid, Responsive, JavaScript). Toutes les offres, hôtels, tarifs et avis sont fictifs.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 TravelGo — Le voyage commence ici. L’expérience fait la différence.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
